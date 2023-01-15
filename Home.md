@@ -1,5 +1,5 @@
 Welcome to the gericht-restaurant wiki!
-# …or create a new repository on the command line
+# …or create a new repository on the command line (&nbsp)
 `echo "# tst" >> README.md`
 `git init`
 `git add README.md` 
